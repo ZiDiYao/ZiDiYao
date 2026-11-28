@@ -477,8 +477,12 @@ text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif}
 <rect class="grid" x="891" y="148" width="14" height="17" rx="3"><title>2026-11-24: No contributions on November 24th.</title></rect>
 <rect class="grid" x="891" y="170" width="14" height="17" rx="3"><title>2026-11-25: No contributions on November 25th.</title></rect>
 <rect class="grid" x="891" y="192" width="14" height="17" rx="3"><title>2026-11-26: No contributions on November 26th.</title></rect>
-<rect class="grid" x="891" y="214" width="14" height="17" rx="3"><title>2026-11-27: No contributions on November 27th.</title></rect>
-<rect class="grid" x="891" y="236" width="14" height="17" rx="3"><title>2026-11-28: No contributions on November 28th.</title></rect>
+<rect class="grid" x="891" y="214" width="14" height="17" rx="3"><title>2026-11-27: 2 contributions on November 27th.</title></rect>
+<style>@keyframes eat327{0%,80.63014%{opacity:1}80.63114%,97%{opacity:0}100%{opacity:1}}</style>
+<g class="eaten" style="animation:eat327 42s linear infinite;color:#b97840"><title>2026-11-27: 2 contributions on November 27th.</title><use xlink:href="#carrot" x="892" y="213" width="13" height="18"/></g>
+<rect class="grid" x="891" y="236" width="14" height="17" rx="3"><title>2026-11-28: 16 contributions on November 28th.</title></rect>
+<style>@keyframes eat326{0%,80.38356%{opacity:1}80.38456%,97%{opacity:0}100%{opacity:1}}</style>
+<g class="eaten" style="animation:eat326 42s linear infinite;color:#db8c43"><title>2026-11-28: 16 contributions on November 28th.</title><use xlink:href="#carrot" x="892" y="235" width="13" height="18"/></g>
 <rect class="grid" x="909" y="104" width="14" height="17" rx="3"><title>2026-11-29: No contributions on November 29th.</title></rect>
 <rect class="grid" x="909" y="126" width="14" height="17" rx="3"><title>2026-11-30: No contributions on November 30th.</title></rect>
 <rect class="grid" x="909" y="148" width="14" height="17" rx="3"><title>2026-12-01: No contributions on December 1st.</title></rect>
