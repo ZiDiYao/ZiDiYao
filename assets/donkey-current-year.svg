@@ -470,21 +470,31 @@ text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif}
 <rect class="grid" x="873" y="192" width="14" height="17" rx="3"><title>2026-11-19: No contributions on November 19th.</title></rect>
 <rect class="grid" x="873" y="214" width="14" height="17" rx="3"><title>2026-11-20: No contributions on November 20th.</title></rect>
 <rect class="grid" x="873" y="236" width="14" height="17" rx="3"><title>2026-11-21: No contributions on November 21st.</title></rect>
-<rect class="grid" x="891" y="104" width="14" height="17" rx="3"><title>2026-11-22: 30 contributions on November 22nd.</title></rect>
+<rect class="grid" x="891" y="104" width="14" height="17" rx="3"><title>2026-11-22: 31 contributions on November 22nd.</title></rect>
 <style>@keyframes eat332{0%,81.86301%{opacity:1}81.86401%,97%{opacity:0}100%{opacity:1}}</style>
-<g class="eaten" style="animation:eat332 42s linear infinite;color:#f4a04a"><title>2026-11-22: 30 contributions on November 22nd.</title><use xlink:href="#carrot" x="892" y="103" width="13" height="18"/></g>
-<rect class="grid" x="891" y="126" width="14" height="17" rx="3"><title>2026-11-23: No contributions on November 23rd.</title></rect>
-<rect class="grid" x="891" y="148" width="14" height="17" rx="3"><title>2026-11-24: No contributions on November 24th.</title></rect>
-<rect class="grid" x="891" y="170" width="14" height="17" rx="3"><title>2026-11-25: No contributions on November 25th.</title></rect>
+<g class="eaten" style="animation:eat332 42s linear infinite;color:#f4a04a"><title>2026-11-22: 31 contributions on November 22nd.</title><use xlink:href="#carrot" x="892" y="103" width="13" height="18"/></g>
+<rect class="grid" x="891" y="126" width="14" height="17" rx="3"><title>2026-11-23: 6 contributions on November 23rd.</title></rect>
+<style>@keyframes eat331{0%,81.61644%{opacity:1}81.61744%,97%{opacity:0}100%{opacity:1}}</style>
+<g class="eaten" style="animation:eat331 42s linear infinite;color:#b97840"><title>2026-11-23: 6 contributions on November 23rd.</title><use xlink:href="#carrot" x="892" y="125" width="13" height="18"/></g>
+<rect class="grid" x="891" y="148" width="14" height="17" rx="3"><title>2026-11-24: 7 contributions on November 24th.</title></rect>
+<style>@keyframes eat330{0%,81.36986%{opacity:1}81.37086%,97%{opacity:0}100%{opacity:1}}</style>
+<g class="eaten" style="animation:eat330 42s linear infinite;color:#b97840"><title>2026-11-24: 7 contributions on November 24th.</title><use xlink:href="#carrot" x="892" y="147" width="13" height="18"/></g>
+<rect class="grid" x="891" y="170" width="14" height="17" rx="3"><title>2026-11-25: 5 contributions on November 25th.</title></rect>
+<style>@keyframes eat329{0%,81.12329%{opacity:1}81.12429%,97%{opacity:0}100%{opacity:1}}</style>
+<g class="eaten" style="animation:eat329 42s linear infinite;color:#b97840"><title>2026-11-25: 5 contributions on November 25th.</title><use xlink:href="#carrot" x="892" y="169" width="13" height="18"/></g>
 <rect class="grid" x="891" y="192" width="14" height="17" rx="3"><title>2026-11-26: No contributions on November 26th.</title></rect>
 <rect class="grid" x="891" y="214" width="14" height="17" rx="3"><title>2026-11-27: 2 contributions on November 27th.</title></rect>
 <style>@keyframes eat327{0%,80.63014%{opacity:1}80.63114%,97%{opacity:0}100%{opacity:1}}</style>
 <g class="eaten" style="animation:eat327 42s linear infinite;color:#b97840"><title>2026-11-27: 2 contributions on November 27th.</title><use xlink:href="#carrot" x="892" y="213" width="13" height="18"/></g>
-<rect class="grid" x="891" y="236" width="14" height="17" rx="3"><title>2026-11-28: 16 contributions on November 28th.</title></rect>
+<rect class="grid" x="891" y="236" width="14" height="17" rx="3"><title>2026-11-28: 35 contributions on November 28th.</title></rect>
 <style>@keyframes eat326{0%,80.38356%{opacity:1}80.38456%,97%{opacity:0}100%{opacity:1}}</style>
-<g class="eaten" style="animation:eat326 42s linear infinite;color:#db8c43"><title>2026-11-28: 16 contributions on November 28th.</title><use xlink:href="#carrot" x="892" y="235" width="13" height="18"/></g>
-<rect class="grid" x="909" y="104" width="14" height="17" rx="3"><title>2026-11-29: No contributions on November 29th.</title></rect>
-<rect class="grid" x="909" y="126" width="14" height="17" rx="3"><title>2026-11-30: No contributions on November 30th.</title></rect>
+<g class="eaten" style="animation:eat326 42s linear infinite;color:#ffbf6b"><title>2026-11-28: 35 contributions on November 28th.</title><use xlink:href="#carrot" x="892" y="235" width="13" height="18"/></g>
+<rect class="grid" x="909" y="104" width="14" height="17" rx="3"><title>2026-11-29: 21 contributions on November 29th.</title></rect>
+<style>@keyframes eat333{0%,82.10959%{opacity:1}82.11059%,97%{opacity:0}100%{opacity:1}}</style>
+<g class="eaten" style="animation:eat333 42s linear infinite;color:#db8c43"><title>2026-11-29: 21 contributions on November 29th.</title><use xlink:href="#carrot" x="910" y="103" width="13" height="18"/></g>
+<rect class="grid" x="909" y="126" width="14" height="17" rx="3"><title>2026-11-30: 3 contributions on November 30th.</title></rect>
+<style>@keyframes eat334{0%,82.35616%{opacity:1}82.35716%,97%{opacity:0}100%{opacity:1}}</style>
+<g class="eaten" style="animation:eat334 42s linear infinite;color:#b97840"><title>2026-11-30: 3 contributions on November 30th.</title><use xlink:href="#carrot" x="910" y="125" width="13" height="18"/></g>
 <rect class="grid" x="909" y="148" width="14" height="17" rx="3"><title>2026-12-01: No contributions on December 1st.</title></rect>
 <rect class="grid" x="909" y="170" width="14" height="17" rx="3"><title>2026-12-02: No contributions on December 2nd.</title></rect>
 <rect class="grid" x="909" y="192" width="14" height="17" rx="3"><title>2026-12-03: No contributions on December 3rd.</title></rect>
