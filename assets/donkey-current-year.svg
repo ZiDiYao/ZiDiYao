@@ -501,7 +501,9 @@ text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif}
 <rect class="grid" x="927" y="170" width="14" height="17" rx="3"><title>2026-12-09: No contributions on December 9th.</title></rect>
 <rect class="grid" x="927" y="192" width="14" height="17" rx="3"><title>2026-12-10: No contributions on December 10th.</title></rect>
 <rect class="grid" x="927" y="214" width="14" height="17" rx="3"><title>2026-12-11: No contributions on December 11th.</title></rect>
-<rect class="grid" x="927" y="236" width="14" height="17" rx="3"><title>2026-12-12: No contributions on December 12th.</title></rect>
+<rect class="grid" x="927" y="236" width="14" height="17" rx="3"><title>2026-12-12: 4 contributions on December 12th.</title></rect>
+<style>@keyframes eat340{0%,83.83562%{opacity:1}83.83662%,97%{opacity:0}100%{opacity:1}}</style>
+<g class="eaten" style="animation:eat340 42s linear infinite;color:#b97840"><title>2026-12-12: 4 contributions on December 12th.</title><use xlink:href="#carrot" x="928" y="235" width="13" height="18"/></g>
 <rect class="grid" x="945" y="104" width="14" height="17" rx="3"><title>2026-12-13: No contributions on December 13th.</title></rect>
 <rect class="grid" x="945" y="126" width="14" height="17" rx="3"><title>2026-12-14: No contributions on December 14th.</title></rect>
 <rect class="grid" x="945" y="148" width="14" height="17" rx="3"><title>2026-12-15: No contributions on December 15th.</title></rect>
